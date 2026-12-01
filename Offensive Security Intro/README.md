@@ -21,7 +21,7 @@ In this room, you'll hack your first website in a safe and legal environment to 
 
 **Answer:** `Offensive Security`
 
-![Task 1 answer](images/02-task1-answer.png)
+![Task 1 answer](https://github.com/Dark-Stunner/TryHackme-Walkthrough/blob/9e57990a0004b559bb86ae285579402b0a1eb8ca/Offensive%20Security%20Intro/02-task1-answer.png)
 
 ---
 
