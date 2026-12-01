@@ -2,7 +2,7 @@
 
 **Room URL:** [https://tryhackme.com/room/offensivesecurityintro](https://tryhackme.com/room/offensivesecurityintro)
 
-![Offensive Security Intro room banner](https://github.com/Dark-Stunner/TryHackme-Walkthrough/blob/4994d759c954cc16cd0d41e1d0948672a36ff30a/Offensive%20Security%20Intro/01-room-banner.png)
+![Offensive Security Intro room banner](images/01-room-banner.png)
 
 Hack your first website (legally, in a safe environment) and experience an ethical hacker's job.
 
@@ -21,7 +21,7 @@ In this room, you'll hack your first website in a safe and legal environment to 
 
 **Answer:** `Offensive Security`
 
-![Task 1 answer](https://github.com/Dark-Stunner/TryHackme-Walkthrough/blob/9e57990a0004b559bb86ae285579402b0a1eb8ca/Offensive%20Security%20Intro/02-task1-answer.png)
+![Task 1 answer](images/02-task1-answer.png)
 
 ---
 
